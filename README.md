@@ -6,7 +6,9 @@
 
 Six landmarks of London with a photo, a short history, a map and directions. Written in SwiftUI with MapKit.
 
-<!-- shots -->
+| Landmarks | Tower Bridge |
+| :---: | :---: |
+| <img src="docs/screenshots/landmarks.png" width="220" alt="Landmarks"> | <img src="docs/screenshots/landmark.png" width="220" alt="Tower Bridge"> |
 
 ## How it works
 
