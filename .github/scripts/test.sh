@@ -35,5 +35,6 @@ TEST_RUNNER_SCREENSHOTS="$PWD/screenshots" xcodebuild test \
   # -quiet hides the reasons, so read them from the result bundle.
   xcrun xcresulttool get test-results summary --path build/ui-tests/Logs/Test/*.xcresult | grep failureText
   xcrun simctl io "$DEVICE" screenshot screenshots/failed.png
+  ls -la "$PWD/screenshots"
   exit 1
 }
