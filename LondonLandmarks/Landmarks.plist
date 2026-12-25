@@ -10,11 +10,11 @@
 		<key>Image</key>
 		<string>BigBen</string>
 		<key>Description</key>
-		<string>Big Ben is the nickname for the Great Bell of the clock at the north end of the Palace of Westminster in London and is usually extended to refer to both the clock and the clock tower.</string>
+		<string>Big Ben is the nickname of the Great Bell of the clock at the north end of the Palace of Westminster. Most people use the name for the clock and its tower too. The tower was completed in 1859 and has been called Elizabeth Tower since 2012.</string>
 		<key>Latitude</key>
-		<string>51.50072919999999</string>
+		<real>51.500729</real>
 		<key>Longitude</key>
-		<string>-0.12462540000001354</string>
+		<real>-0.124625</real>
 	</dict>
 	<dict>
 		<key>Name</key>
@@ -24,11 +24,11 @@
 		<key>Image</key>
 		<string>BuckinghamPalace</string>
 		<key>Description</key>
-		<string>Buckingham Palace is the London residence and administrative headquarters of the monarch of the United Kingdom. Located in the City of Westminster, the palace is often at the centre of state occasions and royal hospitality. </string>
+		<string>Buckingham Palace is the London residence and the administrative headquarters of the monarch of the United Kingdom. It has 775 rooms, and the State Rooms are open to visitors in the summer.</string>
 		<key>Latitude</key>
-		<string>51.501364</string>
+		<real>51.501364</real>
 		<key>Longitude</key>
-		<string>-0.1418899999999894</string>
+		<real>-0.14189</real>
 	</dict>
 	<dict>
 		<key>Name</key>
@@ -38,25 +38,25 @@
 		<key>Image</key>
 		<string>LondonEye</string>
 		<key>Description</key>
-		<string>The London Eye is a giant Ferris wheel on the South Bank of the River Thames in London.</string>
+		<string>The London Eye is a giant wheel on the South Bank of the River Thames. It is 135 metres tall and opened to the public in 2000. One turn takes about half an hour.</string>
 		<key>Latitude</key>
-		<string>51.503324</string>
+		<real>51.503324</real>
 		<key>Longitude</key>
-		<string>-0.1195430000000215</string>
+		<real>-0.119543</real>
 	</dict>
 	<dict>
 		<key>Name</key>
-		<string>St-Pauls Cathedral</string>
+		<string>St Paul's Cathedral</string>
 		<key>Address</key>
 		<string>London EC4M 8AD</string>
 		<key>Image</key>
 		<string>St-Pauls</string>
 		<key>Description</key>
-		<string>St Paul&apos;s Cathedral, London, is an Anglican cathedral, the seat of the Bishop of London and the mother church of the Diocese of London. It sits on Ludgate Hill at the highest point of the City of London and is a Grade I listed building.</string>
+		<string>St Paul's Cathedral is the seat of the Bishop of London. It stands on Ludgate Hill, the highest point of the City of London. Christopher Wren designed it after the Great Fire of 1666, and it was completed in 1710.</string>
 		<key>Latitude</key>
-		<string>51.5138453</string>
+		<real>51.513845</real>
 		<key>Longitude</key>
-		<string>-0.0983506000000034</string>
+		<real>-0.098351</real>
 	</dict>
 	<dict>
 		<key>Name</key>
@@ -66,11 +66,11 @@
 		<key>Image</key>
 		<string>TowerBridge</string>
 		<key>Description</key>
-		<string>Tower Bridge is a combined bascule and suspension bridge in London built between 1886 and 1894. The bridge crosses the River Thames close to the Tower of London and has become an iconic symbol of London.</string>
+		<string>Tower Bridge crosses the River Thames close to the Tower of London. It was built between 1886 and 1894. The two halves of its road open to let tall ships through.</string>
 		<key>Latitude</key>
-		<string>51.50516</string>
+		<real>51.50516</real>
 		<key>Longitude</key>
-		<string>-0.07557599999995546</string>
+		<real>-0.075576</real>
 	</dict>
 	<dict>
 		<key>Name</key>
@@ -80,11 +80,11 @@
 		<key>Image</key>
 		<string>WestminsterAbbey</string>
 		<key>Description</key>
-		<string>The Westminster Abbey Museum was located in the 11th-century vaulted undercroft beneath the former monks&apos; dormitory in Westminster Abbey, London, England.</string>
+		<string>Westminster Abbey is the church where English and British monarchs have been crowned since 1066. More than 3,000 people are buried or remembered here, among them Isaac Newton and Charles Darwin.</string>
 		<key>Latitude</key>
-		<string>51.4992921</string>
+		<real>51.499292</real>
 		<key>Longitude</key>
-		<string>-0.12730970000006891</string>
+		<real>-0.12731</real>
 	</dict>
 </array>
 </plist>
