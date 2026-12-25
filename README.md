@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/halilozel1903/LondonLandmarks/actions/workflows/ci.yml/badge.svg)](https://github.com/halilozel1903/LondonLandmarks/actions/workflows/ci.yml)
 
-![A map of London](Screenshots/london.jpg)
+![A map of London](docs/london.jpg)
 
 Six landmarks of London with a photo, a short history, a map and directions. Written in SwiftUI with MapKit.
 

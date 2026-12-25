@@ -12,7 +12,6 @@ class AppTestCase: XCTestCase {
 
     func screenshot(_ name: String) throws {
         guard let folder = ProcessInfo.processInfo.environment["SCREENSHOTS"] else { return }
-        try FileManager.default.createDirectory(atPath: folder, withIntermediateDirectories: true)
         let url = URL(fileURLWithPath: folder).appendingPathComponent("\(name).png")
         try XCUIScreen.main.screenshot().pngRepresentation.write(to: url)
     }
