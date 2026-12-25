@@ -5,13 +5,14 @@ final class LandmarkTests: AppTestCase {
         waitFor(app.staticTexts["Big Ben"])
         try screenshot("landmarks")
 
-        app.staticTexts["Tower Bridge"].tap()
-        waitFor(app.maps.firstMatch)
-        XCTAssertTrue(app.buttons["Directions"].exists)
+        let landmark = app.staticTexts["Tower Bridge"]
+        if !landmark.exists || !landmark.isHittable { app.swipeUp() }
+        landmark.tap()
+        waitFor(app.buttons["Directions"])
         sleep(8) // the map tiles come from the network
         try screenshot("landmark")
 
         app.navigationBars.buttons.element(boundBy: 0).tap()
-        waitFor(app.staticTexts["Westminster Abbey"])
+        waitFor(landmark)
     }
 }
